@@ -30,7 +30,7 @@ CFG
 run = true
 [connect]
 address = "$TS_ADDRESS"
-name = "${BOT_NAME:-MusicBot}"
+name = "${BOT_NAME:-voker music}"
 channel = "${TS_CHANNEL:-}"
 server_password = { pw = "${TS_PASSWORD:-}" }
 [events]

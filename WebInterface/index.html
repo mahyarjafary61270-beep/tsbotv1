@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TSBot — پنل مدیریت لوکس موزیک (نسخه نهایی)</title>
+  <title>voker music — پنل مدیریت لوکس موزیک</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -524,7 +524,7 @@
             </svg>
           </div>
           <div class="sidebar-brand-text transition-opacity duration-200">
-            <div class="text-base font-extrabold tracking-tight text-[#F3F7F4] leading-tight ltr-isolate text-right">TSBot</div>
+            <div class="text-base font-extrabold tracking-tight text-[#F3F7F4] leading-tight ltr-isolate text-right">voker music</div>
             <div class="text-[11px] text-[#96A59D] font-medium">استودیو کنترل موزیک</div>
           </div>
         </div>
@@ -731,10 +731,15 @@
         { id: 'h4', track: CATALOG[6], by: 'Sara', time: '۱ ساعت پیش' }
       ],
       radios: [
-        { id: 'r1', name: 'Emerald Deep Lounge', genre: 'Deep House', listeners: 14, bitrate: '192 kbps AAC', url: 'https://stream.example.invalid/emerald-lounge', art: ART.emerald, active: false },
-        { id: 'r2', name: 'Midnight Jazz Room', genre: 'Smooth Jazz', listeners: 9, bitrate: '128 kbps Opus', url: 'https://stream.example.invalid/jazz-room', art: ART.jazz, active: false },
-        { id: 'r3', name: 'Rainy Focus Radio', genre: 'Lo-Fi / Ambient', listeners: 22, bitrate: '192 kbps AAC', url: 'https://stream.example.invalid/focus-rain', art: ART.rain, active: false },
-        { id: 'r4', name: 'Analog Synth FM', genre: 'Synthwave', listeners: 6, bitrate: '128 kbps Opus', url: 'https://stream.example.invalid/synth-fm', art: ART.synth, active: false }
+        { id: 'r0', name: 'Popular', genre: 'پرطرفدار', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/popular/radio.mp3', art: ART.emerald, active: false },
+        { id: 'r1', name: 'Rap Fa', genre: 'رپ فارسی', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/rapfa/radio.mp3', art: ART.vinyl, active: false },
+        { id: 'r2', name: 'Phonk', genre: 'پرانرژی', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/phonk/radio.mp3', art: ART.synth, active: false },
+        { id: 'r3', name: 'Shooti', genre: 'شوتی و جاده‌ای', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/shooti/radio.mp3', art: ART.water, active: false },
+        { id: 'r4', name: 'Classic', genre: 'قدیمی و خاطره‌انگیز', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/classic/radio.mp3', art: ART.jazz, active: false },
+        { id: 'r5', name: 'Khaaz', genre: 'نوستالژی', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/khaaz/radio.mp3', art: ART.rain, active: false },
+        { id: 'r6', name: 'Ebi', genre: 'ابی (اختصاصی)', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/ebi/radio.mp3', art: ART.emerald, active: false },
+        { id: 'r7', name: 'HipHop', genre: 'هیپ‌هاپ خارجی', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/hiphop/radio.mp3', art: ART.synth, active: false },
+        { id: 'r8', name: 'Lo-Fi', genre: 'آروم و تمرکز', listeners: 0, bitrate: 'MP3 Stream', url: 'https://stream.radiox.pro/listen/lofi/radio.mp3', art: ART.rain, active: false }
       ],
       playlists: [
         { id: 'p1', name: 'شبانه و آرام', desc: 'گزیده‌ای از دیپ‌هوس و امبینت برای تمرکز شبانه', tracks: ['t1', 't2', 't5', 't8'], art: ART.rain },
@@ -760,7 +765,7 @@
       consoleHistory: [],
       consoleHistoryIdx: -1,
       settings: {
-        BOT_NAME: 'MusicBot',
+        BOT_NAME: 'voker music',
         TS_ADDRESS: 'ts.your-server.ir:9987',
         TS_CHANNEL: 'Lounge · Hi-Fi',
         TS_PASSWORD: '••••••••',
@@ -1713,7 +1718,7 @@
       return `
         <div class="card overflow-hidden page-enter">
           <div class="px-4 py-3 bg-[#0B100F] border-b border-[#28342E]/70 flex items-center justify-between">
-            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#E86A6A]/80"></span><span class="w-2.5 h-2.5 rounded-full bg-[#E5B96B]/80"></span><span class="w-2.5 h-2.5 rounded-full bg-[#72D69A]/80"></span><span class="font-mono-code text-xs text-[#96A59D] mr-3">ts3audiobot@railway ~ %</span></div>
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#E86A6A]/80"></span><span class="w-2.5 h-2.5 rounded-full bg-[#E5B96B]/80"></span><span class="w-2.5 h-2.5 rounded-full bg-[#72D69A]/80"></span><span class="font-mono-code text-xs text-[#96A59D] mr-3">voker-music@railway ~ %</span></div>
             <button class="text-[11px] text-[#96A59D] hover:text-[#F3F7F4]" onclick="execCommand('!clear')">پاک‌سازی</button>
           </div>
           <div id="consoleScroll" class="bg-[#060808] p-4 sm:p-5 h-[400px] overflow-y-auto space-y-2 font-mono-code text-xs sm:text-[13px]">
